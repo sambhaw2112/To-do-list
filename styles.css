@@ -1,0 +1,8 @@
+body {
+    background: linear-gradient(to right, blue, cyan);
+}
+
+h1 {
+    margin-left: 40%;
+    margin-top: 10%;
+}
